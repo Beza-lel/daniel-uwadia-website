@@ -1,0 +1,178 @@
+{
+  "14": {
+    "name": "food",
+    "slug": "food"
+  },
+  "15": {
+    "name": "hipster",
+    "slug": "hipster"
+  },
+  "16": {
+    "name": "camera",
+    "slug": "camera"
+  },
+  "17": {
+    "name": "cool",
+    "slug": "cool"
+  },
+  "18": {
+    "name": "chilled",
+    "slug": "chilled"
+  },
+  "19": {
+    "name": "coctail",
+    "slug": "coctail"
+  },
+  "20": {
+    "name": "holidays",
+    "slug": "holidays"
+  },
+  "21": {
+    "name": "light",
+    "slug": "light"
+  },
+  "22": {
+    "name": "place",
+    "slug": "place"
+  },
+  "23": {
+    "name": "video-2",
+    "slug": "video-2"
+  },
+  "24": {
+    "name": "hardware",
+    "slug": "hardware"
+  },
+  "25": {
+    "name": "retro",
+    "slug": "retro"
+  },
+  "26": {
+    "name": "watch",
+    "slug": "watch"
+  },
+  "27": {
+    "name": "mac",
+    "slug": "mac"
+  },
+  "28": {
+    "name": "dark",
+    "slug": "dark"
+  },
+  "43": {
+    "name": "Sport",
+    "slug": "sport"
+  },
+  "52": {
+    "name": "#UNHabitat #UrbanDevelopment #LeadershipJourney #SDG11 #GlobalImpact #EdoState",
+    "slug": "unhabitat-urbandevelopment-leadershipjourney-sdg11-globalimpact-edostate"
+  },
+  "53": {
+    "name": "#UNHabitat #UrbanDevelopment #LeadershipJourney #SDG11 #GlobalImpactEdoState",
+    "slug": "unhabitat-urbandevelopment-leadershipjourney-sdg11-globalimpactedostate"
+  },
+  "54": {
+    "name": "UNHabitat",
+    "slug": "unhabitat"
+  },
+  "55": {
+    "name": "UrbanDevelopment",
+    "slug": "urbandevelopment"
+  },
+  "56": {
+    "name": "LeadershipJourney",
+    "slug": "leadershipjourney"
+  },
+  "57": {
+    "name": "SDG11",
+    "slug": "sdg11"
+  },
+  "58": {
+    "name": "GlobalImpact",
+    "slug": "globalimpact"
+  },
+  "59": {
+    "name": "EdoState",
+    "slug": "edostate"
+  },
+  "60": {
+    "name": "#GSS24 #GlobalSolutionsSummit #YoungGlobalChangers #AfCFTA #CulturalExchange #GlobalSouth",
+    "slug": "gss24-globalsolutionssummit-youngglobalchangers-afcfta-culturalexchange-globalsouth"
+  },
+  "61": {
+    "name": "#GSS24",
+    "slug": "gss24"
+  },
+  "62": {
+    "name": "#AfCFTA",
+    "slug": "afcfta"
+  },
+  "63": {
+    "name": "#YoungGlobalChangers",
+    "slug": "youngglobalchangers"
+  },
+  "64": {
+    "name": "#GlobalSolutionsSummit",
+    "slug": "globalsolutionssummit"
+  },
+  "65": {
+    "name": "#GlobalSouth",
+    "slug": "globalsouth"
+  },
+  "66": {
+    "name": "#CulturalExchange",
+    "slug": "culturalexchange"
+  },
+  "68": {
+    "name": "SmartCities #DigitalTransformation #ISSC2025 #AI #IoT #SustainableDevelopment #AfricaRising #Morocco #Berkane #TechPolicy #UrbanInnovation #DanielUwadia #UNHabitat",
+    "slug": "smartcities-digitaltransformation-issc2025-ai-iot-sustainabledevelopment-africarising-morocco-berkane-techpolicy-urbaninnovation-danieluwadia-unhabitat"
+  },
+  "69": {
+    "name": "DigitalTransformation",
+    "slug": "digitaltransformation"
+  },
+  "70": {
+    "name": "IoT",
+    "slug": "iot"
+  },
+  "71": {
+    "name": "ISSC2025",
+    "slug": "issc2025"
+  },
+  "72": {
+    "name": "DanielUwadia",
+    "slug": "danieluwadia"
+  },
+  "73": {
+    "name": "AfricaRising",
+    "slug": "africarising"
+  },
+  "74": {
+    "name": "TechPolicy",
+    "slug": "techpolicy"
+  },
+  "75": {
+    "name": "Berkane",
+    "slug": "berkane"
+  },
+  "76": {
+    "name": "UrbanInnovation",
+    "slug": "urbaninnovation"
+  },
+  "77": {
+    "name": "AI",
+    "slug": "ai"
+  },
+  "78": {
+    "name": "SmartCities",
+    "slug": "smartcities"
+  },
+  "79": {
+    "name": "SustainableDevelopment",
+    "slug": "sustainabledevelopment"
+  },
+  "80": {
+    "name": "Morocco",
+    "slug": "morocco"
+  }
+}
