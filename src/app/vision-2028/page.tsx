@@ -46,7 +46,7 @@ export default function Vision2028Page() {
       </section>
 
       {/* Pillars */}
-      <section className="py-20 lg:py-32 bg-white dark:bg-bg-primary">
+      <section className="py-20 lg:py-32 bg-white">
         <div className="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-16 xl:px-24">
           <div className="text-center mb-16">
             <SectionLabel className="mb-4">Thematic Pillars</SectionLabel>

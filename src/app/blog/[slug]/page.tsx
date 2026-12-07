@@ -62,7 +62,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
   return (
     <div className="pt-24 lg:pt-28">
       <JsonLd data={jsonLd} />
-      <article className="py-12 lg:py-20 bg-white dark:bg-bg-primary">
+      <article className="py-12 lg:py-20 bg-white">
         <div className="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-16 xl:px-24">
           <Breadcrumbs
             items={[

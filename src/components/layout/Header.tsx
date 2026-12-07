@@ -6,7 +6,6 @@ import { usePathname } from 'next/navigation';
 import { Menu, X } from 'lucide-react';
 import { navigation } from '@/config/site';
 import { cn } from '@/lib/utils';
-import { ThemeToggle } from '@/components/theme/ThemeToggle';
 
 export function Header() {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -46,8 +45,8 @@ export function Header() {
       className={cn(
         'fixed top-0 left-0 right-0 z-50 transition-all duration-200',
         isScrolled
-          ? 'bg-white/95 dark:bg-bg-primary/95 backdrop-blur-md border-b border-border-subtle shadow-xs'
-          : 'bg-white dark:bg-bg-primary'
+          ? 'bg-white/95 backdrop-blur-md border-b border-border-subtle shadow-xs'
+          : 'bg-white'
       )}
       onKeyDown={handleKeyDown}
     >
@@ -58,7 +57,7 @@ export function Header() {
             <img
               src="/assets/brand/logo-main.svg"
               alt="Daniel Uwadia"
-              className="h-8 lg:h-10 w-auto dark:brightness-0 dark:invert"
+              className="h-8 lg:h-10 w-auto"
             />
           </Link>
 
@@ -77,28 +76,24 @@ export function Header() {
                 {item.label}
               </Link>
             ))}
-            <ThemeToggle />
           </div>
 
-          <div className="flex items-center gap-1 lg:hidden">
-            <ThemeToggle />
-            <button
-              className="p-2 -mr-2 rounded-lg hover:bg-bg-secondary transition-colors"
+          <button
+            className="lg:hidden p-2 -mr-2 rounded-lg hover:bg-bg-secondary transition-colors"
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
             aria-expanded={isMobileMenuOpen}
             aria-controls="mobile-menu"
             aria-label={isMobileMenuOpen ? 'Close menu' : 'Open menu'}
           >
             {isMobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
-            </button>
-          </div>
+          </button>
         </nav>
       </div>
 
       {isMobileMenuOpen && (
         <div
           id="mobile-menu"
-          className="lg:hidden fixed inset-0 top-16 bg-white dark:bg-bg-primary z-40 overflow-y-auto"
+          className="lg:hidden fixed inset-0 top-16 bg-white z-40 overflow-y-auto"
           role="dialog"
           aria-modal="true"
           aria-label="Navigation menu"

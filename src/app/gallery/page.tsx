@@ -32,7 +32,7 @@ export default function GalleryPage() {
 
   return (
     <div className="pt-24 lg:pt-28">
-      <section className="py-12 lg:py-20 bg-white dark:bg-bg-primary">
+      <section className="py-12 lg:py-20 bg-white">
         <div className="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-16 xl:px-24">
           <Breadcrumbs items={[{ label: 'Gallery' }]} />
           <div className="max-w-3xl mb-12">

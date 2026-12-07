@@ -49,23 +49,8 @@
   src: url('https://fonts.gstatic.com/s/lato/v24/S6u9w4BMUTPHh50XSwaPGR_p.woff2') format('woff2');
 }
 
-@variant dark (&:where(.dark, .dark *));
-
 html {
   scroll-behavior: smooth;
-}
-
-html.dark {
-  --color-bg-primary: #0F1117;
-  --color-bg-secondary: #1A1D27;
-  --color-bg-alt: #151820;
-  --color-bg-blue: #1A2340;
-  --color-bg-gold: #2A2518;
-  --color-text-primary: #F0F0F2;
-  --color-text-secondary: #9CA3AF;
-  --color-border-subtle: #2D3140;
-  --color-brand-dark: #0A0D14;
-  color-scheme: dark;
 }
 
 body {

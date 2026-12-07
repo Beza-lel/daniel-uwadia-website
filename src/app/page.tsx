@@ -28,7 +28,7 @@ export default function HomePage() {
   return (
     <>
       {/* Hero Section */}
-      <section className="pt-24 lg:pt-32 pb-16 lg:pb-24 bg-white dark:bg-bg-primary">
+      <section className="pt-24 lg:pt-32 pb-16 lg:pb-24 bg-white">
         <div className="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-16 xl:px-24">
           <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
             <div className="order-2 lg:order-1">
@@ -86,7 +86,7 @@ export default function HomePage() {
       </section>
 
       {/* Events Section */}
-      <section className="py-20 lg:py-32 bg-white dark:bg-bg-primary">
+      <section className="py-20 lg:py-32 bg-white">
         <div className="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-16 xl:px-24">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div className="relative aspect-[4/3] rounded-3xl overflow-hidden bg-bg-secondary">
@@ -128,7 +128,7 @@ export default function HomePage() {
             {focusAreas.map((area) => (
               <div
                 key={area.title}
-                className="bg-white dark:bg-bg-secondary p-8 rounded-2xl border border-border-subtle hover:border-brand-blue/20 hover:shadow-md transition-all duration-300"
+                className="bg-white p-8 rounded-2xl border border-border-subtle hover:border-brand-blue/20 hover:shadow-md transition-all duration-300"
               >
                 <div className="w-12 h-12 rounded-xl bg-bg-blue flex items-center justify-center text-brand-blue mb-5">
                   {iconMap[area.icon]}
@@ -142,7 +142,7 @@ export default function HomePage() {
       </section>
 
       {/* Latest Updates */}
-      <section className="py-20 lg:py-32 bg-white dark:bg-bg-primary">
+      <section className="py-20 lg:py-32 bg-white">
         <div className="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-16 xl:px-24">
           <div className="flex items-end justify-between mb-12">
             <div>

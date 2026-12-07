@@ -68,7 +68,7 @@ export default function AboutPage() {
   return (
     <div className="pt-24 lg:pt-28">
       {/* Hero */}
-      <section className="py-12 lg:py-20 bg-white dark:bg-bg-primary">
+      <section className="py-12 lg:py-20 bg-white">
         <div className="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-16 xl:px-24">
           <Breadcrumbs items={[{ label: 'About' }]} />
           <div className="grid lg:grid-cols-5 gap-12 lg:gap-16 items-start">
@@ -149,7 +149,7 @@ export default function AboutPage() {
       </section>
 
       {/* Work Experience */}
-      <section className="py-20 lg:py-32 bg-white dark:bg-bg-primary">
+      <section className="py-20 lg:py-32 bg-white">
         <div className="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-16 xl:px-24">
           <div className="max-w-4xl mx-auto">
             <SectionLabel className="mb-4">Career</SectionLabel>
@@ -181,7 +181,7 @@ export default function AboutPage() {
             <div>
               <SectionLabel className="mb-4">Education</SectionLabel>
               <h2 className="text-xl font-black mb-6">Education</h2>
-              <div className="bg-white dark:bg-bg-secondary p-6 rounded-2xl border border-border-subtle">
+              <div className="bg-white p-6 rounded-2xl border border-border-subtle">
                 <p className="font-bold">B.Sc. Physiology</p>
                 <p className="text-text-secondary text-sm mt-1">University of Benin, Benin City, 2014</p>
               </div>
@@ -189,7 +189,7 @@ export default function AboutPage() {
               <h2 className="text-xl font-black mb-6 mt-12">Professional Courses</h2>
               <div className="space-y-4">
                 {courses.map((course, i) => (
-                  <div key={i} className="bg-white dark:bg-bg-secondary p-5 rounded-2xl border border-border-subtle">
+                  <div key={i} className="bg-white p-5 rounded-2xl border border-border-subtle">
                     <p className="text-sm text-text-secondary leading-relaxed">{course}</p>
                   </div>
                 ))}
@@ -201,7 +201,7 @@ export default function AboutPage() {
               <h2 className="text-xl font-black mb-6">Professional Affiliations</h2>
               <div className="space-y-3">
                 {affiliations.map((aff, i) => (
-                  <div key={i} className="flex items-start gap-3 bg-white dark:bg-bg-secondary p-4 rounded-xl border border-border-subtle">
+                  <div key={i} className="flex items-start gap-3 bg-white p-4 rounded-xl border border-border-subtle">
                     <div className="w-2 h-2 rounded-full bg-brand-blue mt-1.5 flex-shrink-0" />
                     <p className="text-sm">{aff}</p>
                   </div>

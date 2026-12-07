@@ -56,7 +56,7 @@ export function ContactForm({ source = 'contact' }: ContactFormProps) {
 
   if (status === 'success') {
     return (
-      <div className="bg-white dark:bg-bg-secondary p-8 rounded-2xl border border-border-subtle text-center">
+      <div className="bg-white p-8 rounded-2xl border border-border-subtle text-center">
         <CheckCircle2 className="w-12 h-12 text-green-600 mx-auto mb-4" />
         <h3 className="text-xl font-bold mb-2">Message Sent</h3>
         <p className="text-text-secondary">Thank you for your message. We will get back to you soon.</p>
@@ -71,7 +71,7 @@ export function ContactForm({ source = 'contact' }: ContactFormProps) {
   }
 
   return (
-    <form onSubmit={handleSubmit} className="bg-white dark:bg-bg-secondary p-8 rounded-2xl border border-border-subtle space-y-6" noValidate>
+    <form onSubmit={handleSubmit} className="bg-white p-8 rounded-2xl border border-border-subtle space-y-6" noValidate>
       <Field label="Full Name" name="name" type="text" error={errors.name} required />
       <Field label="Email" name="email" type="email" error={errors.email} required />
       <Field label="Subject" name="subject" type="text" error={errors.subject} required />
@@ -96,7 +96,7 @@ export function ContactForm({ source = 'contact' }: ContactFormProps) {
       {errors.consent && <p className="text-red-600 text-xs -mt-4" role="alert">{errors.consent}</p>}
 
       {status === 'error' && (
-        <div className="flex items-center gap-2 text-red-600 dark:text-red-400 text-sm bg-red-50 dark:bg-red-950/30 p-3 rounded-xl" role="alert">
+        <div className="flex items-center gap-2 text-red-600 text-sm bg-red-50 p-3 rounded-xl" role="alert">
           <AlertCircle className="w-4 h-4 flex-shrink-0" />
           Something went wrong. Please try again.
         </div>
